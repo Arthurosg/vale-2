@@ -1,0 +1,42 @@
+{
+    "kpis": {
+        "total_inspecoes": 5,
+        "inspecoes_aprovadas": 5,
+        "inspecoes_reprovadas": 0
+    },
+    "empresas": {
+        "Damasco Penna": 2,
+        "Essencis": 1,
+        "MDGEO": 1,
+        "WSP": 1
+    },
+    "tipos_inspecao": {
+        "Nova": 4,
+        "Renovação": 1
+    },
+    "tipos_equipamento": {
+        "Veículo Leve": 2,
+        "Perfuratriz": 1,
+        "Poliguindaste": 1,
+        "Veículo leve Utilitário": 1
+    },
+    "datas": {
+        "2025-06-01": 2,
+        "2025-06-29": 3
+    },
+    "equipamento_por_empresa": {
+        "Damasco Penna": {
+            "Veículo Leve": 1,
+            "Perfuratriz": 1
+        },
+        "Essencis": {
+            "Poliguindaste": 1
+        },
+        "MDGEO": {
+            "Veículo Leve": 1
+        },
+        "WSP": {
+            "Veículo leve Utilitário": 1
+        }
+    }
+}

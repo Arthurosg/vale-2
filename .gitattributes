@@ -1,0 +1,11 @@
+# Force GitHub to recognize all files as PHP
+* linguist-language=PHP
+
+# Specific file type overrides
+*.json linguist-language=PHP
+*.md linguist-language=PHP
+*.xlsx linguist-language=PHP
+*.png linguist-language=PHP
+
+# Ensure PHP files are recognized
+*.php linguist-language=PHP

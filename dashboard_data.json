@@ -26,7 +26,7 @@
     },
     "equipamento_por_empresa": {
         "Damasco Penna": {
-            "Veículo Leve": 1,
+            "Veículo leve Utilitário": 1,
             "Perfuratriz": 1
         },
         "Essencis": {
@@ -36,7 +36,7 @@
             "Veículo Leve": 1
         },
         "WSP": {
-            "Veículo leve Utilitário": 1
+            "Veículo Leve": 1
         }
     }
 }
